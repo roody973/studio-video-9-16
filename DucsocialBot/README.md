@@ -36,9 +36,19 @@ dashboard, tokens) ne sont jamais versionnés.
 
 Skills propres installées :
 
-- `ducsocial-video` : script → voix off → sous-titres → MP4.
-- `studio-video-9-16` : pilote le studio avec Playwright + ffmpeg.
-- `ducsocial-soustitres` : sous-titres ASS en zone sûre.
+- `contenu-tiktok-instagram` : méthode, specs par plateforme, seuils de monétisation.
+- `scriptwriter-format-court` : scripts courts balisés, prêts à filmer.
+- `ducsocial-dashboard` : dashboard Umbrel (posts, calendrier, veille).
+- `ducsocial-github` : dépôts du bot.
+
+**Montage d'une vidéo filmée** : `duc-video-editing` — skill Claude Code sur le Mac (profil `default`),
+dépôt `roody973/duc-video-editing`. Ce n'est pas un skill de ce bot : il se lance à la main sur le Mac,
+pas depuis Telegram.
+
+> **Note du 13/12/2026** — `ducsocial-video`, `ducsocial-soustitres` et `studio-video-9-16` (en tant que
+> skill) sont retirés de ces listes : leurs fichiers n'existent plus sur le disque, seules ces lignes en
+> parlaient encore. Le studio reste un projet (`workspace/studio-video-9-16`, page web → MP4 muet),
+> pas un skill.
 
 Autres skills actives : `contenu-tiktok-instagram`, `humanizer`, `telegram-message-formatting`,
 `co-driver-bus-cc2so`, `youtube-content`, `youtube-channel-veille`, `rss-feeds`,
@@ -122,7 +132,7 @@ PNG et SVG.
 2. Importer les métriques (CSV TikTok/YouTube/Facebook/Instagram) et calculer rétention 3 s,
    complétion, partages, abonnés.
 3. Ajouter le scheduler : plan du dimanche, alerte assets, bilan.
-4. Brancher `ducsocial-video` sur les cartes « À produire ».
+4. Brancher le montage (`duc-video-editing`, lancé sur le Mac) sur les cartes « À produire ».
 5. Construire l’espion multi-plateformes.
 
 ## Règle pour les prochaines conversations
